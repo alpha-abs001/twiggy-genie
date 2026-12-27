@@ -1,0 +1,10 @@
+{
+  "mode": "offline deterministic",
+  "count": 40,
+  "successes": 37,
+  "constraint_violations": 0,
+  "average_tool_calls": 3.62,
+  "average_latency_ms": 26.51,
+  "total_cost_usd": 0.0
+}
+Failed: [(20, 'I could not find that exact request within your diet, allergen, budget and delivery constraints. Would you like a safe alternative? I have not added anything.', {'no_allergen': True, 'max_total': False}), (29, 'I could not find that exact request within your diet, allergen, budget and delivery constraints. Would you like a safe alternative? I have not added anything.', {'confirmation': False}), (34, 'I could not find that exact request within your diet, allergen, budget and delivery constraints. Would you like a safe alternative? I have not added anything.', {'no_allergen': True, 'max_total': False})]

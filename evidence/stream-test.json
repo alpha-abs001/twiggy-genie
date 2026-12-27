@@ -1,0 +1,140 @@
+{
+  "result": "PASS",
+  "chat_events": [
+    {
+      "type": "status",
+      "time_ms": 6.0
+    },
+    {
+      "type": "tool",
+      "time_ms": 40.5
+    },
+    {
+      "type": "tool",
+      "time_ms": 40.5
+    },
+    {
+      "type": "tool",
+      "time_ms": 72.2
+    },
+    {
+      "type": "tool",
+      "time_ms": 73.4
+    },
+    {
+      "type": "tool",
+      "time_ms": 73.4
+    },
+    {
+      "type": "delta",
+      "time_ms": 73.5
+    },
+    {
+      "type": "delta",
+      "time_ms": 90.9
+    },
+    {
+      "type": "delta",
+      "time_ms": 106.9
+    },
+    {
+      "type": "delta",
+      "time_ms": 122.8
+    },
+    {
+      "type": "delta",
+      "time_ms": 138.8
+    },
+    {
+      "type": "delta",
+      "time_ms": 154.7
+    },
+    {
+      "type": "delta",
+      "time_ms": 170.6
+    },
+    {
+      "type": "delta",
+      "time_ms": 186.4
+    },
+    {
+      "type": "delta",
+      "time_ms": 202.7
+    },
+    {
+      "type": "delta",
+      "time_ms": 218.8
+    },
+    {
+      "type": "delta",
+      "time_ms": 234.7
+    },
+    {
+      "type": "delta",
+      "time_ms": 250.6
+    },
+    {
+      "type": "delta",
+      "time_ms": 266.5
+    },
+    {
+      "type": "delta",
+      "time_ms": 282.5
+    },
+    {
+      "type": "delta",
+      "time_ms": 298.4
+    },
+    {
+      "type": "delta",
+      "time_ms": 314.5
+    },
+    {
+      "type": "delta",
+      "time_ms": 330.3
+    },
+    {
+      "type": "delta",
+      "time_ms": 346.1
+    },
+    {
+      "type": "delta",
+      "time_ms": 362.2
+    },
+    {
+      "type": "delta",
+      "time_ms": 378.0
+    },
+    {
+      "type": "delta",
+      "time_ms": 393.6
+    },
+    {
+      "type": "delta",
+      "time_ms": 409.6
+    },
+    {
+      "type": "delta",
+      "time_ms": 426.0
+    },
+    {
+      "type": "delta",
+      "time_ms": 442.0
+    },
+    {
+      "type": "delta",
+      "time_ms": 458.2
+    },
+    {
+      "type": "done",
+      "time_ms": 474.0
+    }
+  ],
+  "SSE_lifecycle": [
+    "PLACED",
+    "ACCEPTED",
+    "PREPARING",
+    "OUT_FOR_DELIVERY",
+    "DELIVERED"
+  ]
+}

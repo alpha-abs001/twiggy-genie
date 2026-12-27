@@ -1,0 +1,70 @@
+{
+  "result": "PASS",
+  "transport": "real HTTP",
+  "operations": [
+    {
+      "method": "initialize",
+      "tool": null,
+      "isError": false
+    },
+    {
+      "method": "tools/list",
+      "tool": null,
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "search_restaurants",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "get_menu",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "place_order",
+      "isError": true
+    },
+    {
+      "method": "tools/call",
+      "tool": "add_to_cart",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "view_cart",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "preview_order",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "place_order",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "place_order",
+      "isError": true
+    },
+    {
+      "method": "tools/call",
+      "tool": "track_order",
+      "isError": false
+    },
+    {
+      "method": "SSE first event",
+      "isError": false
+    },
+    {
+      "method": "tools/call",
+      "tool": "cancel_order",
+      "isError": false
+    }
+  ]
+}
